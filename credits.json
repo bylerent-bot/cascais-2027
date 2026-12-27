@@ -1,0 +1,72 @@
+{
+ "hero": {
+  "page": "https://commons.wikimedia.org/wiki/File:Cascais_-_Santa_Marta_(53854018150).jpg",
+  "lic": "CC BY 2.0",
+  "by": "Jorge Franganillo"
+ },
+ "square": {
+  "page": "https://commons.wikimedia.org/wiki/File:Walking_around_Cascais_(49663277256).jpg",
+  "lic": "CC BY 2.0",
+  "by": "Daniel from Glasgow, United Kingdom"
+ },
+ "beach": {
+  "page": "https://commons.wikimedia.org/wiki/File:Cascais_beach_02.JPG",
+  "lic": "CC BY-SA 3.0",
+  "by": "Husond"
+ },
+ "street": {
+  "page": "https://commons.wikimedia.org/wiki/File:CascaisStreet1.jpg",
+  "lic": "CC BY 2.0",
+  "by": "spacetrash from Osaka, JAPAN"
+ },
+ "pena": {
+  "page": "https://commons.wikimedia.org/wiki/File:Sintra_-_Palacio_da_Pena_(20332995770).jpg",
+  "lic": "CC BY 2.0",
+  "by": "Singa Hitam"
+ },
+ "well": {
+  "page": "https://commons.wikimedia.org/wiki/File:Po%C3%A7o_Inici%C3%A1tico,_Quinta_da_Regaleira_12.jpg",
+  "lic": "CC BY 4.0",
+  "by": "Kent Wang"
+ },
+ "bay": {
+  "page": "https://commons.wikimedia.org/wiki/File:View_on_Estoril_and_Cascais_2012.jpg",
+  "lic": "CC BY-SA 4.0",
+  "by": "Apetrov09703"
+ },
+ "tower": {
+  "page": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg",
+  "lic": "CC BY-SA 3.0",
+  "by": "Alvesgaspar"
+ },
+ "abbey": {
+  "page": "https://commons.wikimedia.org/wiki/File:Monasterio_de_los_Jer%C3%B3nimos,_Lisboa,_Portugal,_2022-07-24,_DD_38-40_HDR.jpg",
+  "lic": "CC BY-SA 4.0",
+  "by": "Diego Delso"
+ },
+ "tram": {
+  "page": "https://commons.wikimedia.org/wiki/File:Lisbon-Day3-1_(34184431096).jpg",
+  "lic": "CC BY 2.0",
+  "by": "Ajay Suresh from New York, NY, USA"
+ },
+ "aquarium": {
+  "page": "https://commons.wikimedia.org/wiki/File:Ocean%C3%A1rio_de_Lisboa_-_Portugal_(32926583727).jpg",
+  "lic": "CC BY-SA 2.0",
+  "by": "Vitor Oliveira from Torres Vedras, PORTUGAL"
+ },
+ "river": {
+  "page": "https://commons.wikimedia.org/wiki/File:Lisbon_Oceanarium_2.jpg",
+  "lic": "CC BY 4.0",
+  "by": "Carlos Costa, European Commission"
+ },
+ "roca": {
+  "page": "https://commons.wikimedia.org/wiki/File:Coasts_of_Cabo_da_Roca_13.jpg",
+  "lic": "CC BY 4.0",
+  "by": "Kent Wang"
+ },
+ "guincho": {
+  "page": "https://commons.wikimedia.org/wiki/File:Praia_do_Guincho,_west_coast_of_Portugal._View_to_north_2014-09-19_(cropped).jpg",
+  "lic": "CC BY-SA 4.0",
+  "by": "Reino Baptista"
+ }
+}
